@@ -1,5 +1,12 @@
 # @chat-adapter/state-redis
 
+## 4.23.1
+
+### Patch Changes
+
+- 67e0e1b: Fix `createRedisState` typings so `url` appears in IntelliSense and the factory accepts an existing Redis client.
+  - chat@4.23.1
+
 ## 4.23.0
 
 ### Patch Changes

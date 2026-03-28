@@ -1,5 +1,11 @@
 # @chat-adapter/state-ioredis
 
+## 4.23.1
+
+### Patch Changes
+
+- chat@4.23.1
+
 ## 4.23.0
 
 ### Patch Changes
